@@ -1,1 +1,1 @@
-Welcome to the N4r23d214 wiki!
+Witam! Proszę przejść tutaj ==> [N4r23'd214](https://github.com/Pot-wor/N4r23d214.wiki.git)
